@@ -128,11 +128,11 @@ export default function HomePage() {
       <div id="testimonials-home" data-section="testimonials-home">
         <TestimonialCardOne
           testimonials={[
-            { id: "1", name: "Mercy A.", role: "Local Resident", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg", imageAlt: "Mercy A." },
-            { id: "2", name: "John K.", role: "Small Business Owner", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg", imageAlt: "John K." },
-            { id: "3", name: "Sarah W.", role: "Homemaker", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg", imageAlt: "Sarah W." },
-            { id: "4", name: "David M.", role: "Community Leader", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg", imageAlt: "David M." },
-            { id: "5", name: "Akinyi P.", role: "Retired Teacher", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg", imageAlt: "Akinyi P." }
+            { id: "1", name: "Mercy A.", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg", imageAlt: "Mercy A." },
+            { id: "2", name: "John K.", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg", imageAlt: "John K." },
+            { id: "3", name: "Sarah W.", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg", imageAlt: "Sarah W." },
+            { id: "4", name: "David M.", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg", imageAlt: "David M." },
+            { id: "5", name: "Akinyi P.", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg", imageAlt: "Akinyi P." }
           ]}
           carouselMode="buttons"
           gridVariant="uniform-all-items-equal"
