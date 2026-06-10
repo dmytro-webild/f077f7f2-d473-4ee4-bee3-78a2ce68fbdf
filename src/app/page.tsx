@@ -49,11 +49,11 @@ export default function HomePage() {
           description="Discover fresh produce, daily essentials, and unbeatable offers right here in Kericho. Quality you can trust, prices you'll love."
           background={{ variant: "radial-gradient" }}
           testimonials={[
-            { name: "Mercy A.", handle: "@mercy_a", testimonial: "Kipchimatt always has the freshest greens! Shopping here is a delight.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg", imageAlt: "Customer Mercy A." },
-            { name: "John K.", handle: "@john_k", testimonial: "Great prices and friendly staff. It's truly the heart of shopping in Kericho.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg", imageAlt: "Customer John K." },
-            { name: "Sarah W.", handle: "@sarah_w", testimonial: "I love the variety of products and the easy layout. Always find what I need!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg", imageAlt: "Customer Sarah W." },
-            { name: "David M.", handle: "@david_m", testimonial: "From grains to personal care, Kipchimatt has everything. Highly recommend!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg", imageAlt: "Customer David M." },
-            { name: "Akinyi P.", handle: "@akinyi_p", testimonial: "Karibu Kipchimatt indeed! It feels like coming home every time I visit.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg", imageAlt: "Customer Akinyi P." }
+            { name: "Mercy A.", handle: "@mercy_a", testimonial: "Kipchimatt always has the freshest greens! Shopping here is a delight.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg?_wi=1", imageAlt: "Customer Mercy A." },
+            { name: "John K.", handle: "@john_k", testimonial: "Great prices and friendly staff. It's truly the heart of shopping in Kericho.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg?_wi=1", imageAlt: "Customer John K." },
+            { name: "Sarah W.", handle: "@sarah_w", testimonial: "I love the variety of products and the easy layout. Always find what I need!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg?_wi=1", imageAlt: "Customer Sarah W." },
+            { name: "David M.", handle: "@david_m", testimonial: "From grains to personal care, Kipchimatt has everything. Highly recommend!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg?_wi=1", imageAlt: "Customer David M." },
+            { name: "Akinyi P.", handle: "@akinyi_p", testimonial: "Karibu Kipchimatt indeed! It feels like coming home every time I visit.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg?_wi=1", imageAlt: "Customer Akinyi P." }
           ]}
           testimonialRotationInterval={5000}
           useInvertedBackground={false}
@@ -128,11 +128,11 @@ export default function HomePage() {
       <div id="testimonials-home" data-section="testimonials-home">
         <TestimonialCardOne
           testimonials={[
-            { id: "1", name: "Mercy A.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg", imageAlt: "Mercy A." },
-            { id: "2", name: "John K.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg", imageAlt: "John K." },
-            { id: "3", name: "Sarah W.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg", imageAlt: "Sarah W." },
-            { id: "4", name: "David M.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg", imageAlt: "David M." },
-            { id: "5", name: "Akinyi P.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg", imageAlt: "Akinyi P." }
+            { id: "1", name: "Mercy A.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg?_wi=2", imageAlt: "Mercy A." },
+            { id: "2", name: "John K.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg?_wi=2", imageAlt: "John K." },
+            { id: "3", name: "Sarah W.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg?_wi=2", imageAlt: "Sarah W." },
+            { id: "4", name: "David M.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg?_wi=2", imageAlt: "David M." },
+            { id: "5", name: "Akinyi P.", role: "Loyal Customer", company: "Kericho", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg?_wi=2", imageAlt: "Akinyi P." }
           ]}
           carouselMode="buttons"
           gridVariant="uniform-all-items-equal"
