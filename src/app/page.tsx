@@ -49,11 +49,11 @@ export default function HomePage() {
           description="Discover fresh produce, daily essentials, and unbeatable offers right here in Kericho. Quality you can trust, prices you'll love."
           background={{ variant: "radial-gradient" }}
           testimonials={[
-            { name: "Mercy A.", quote: "Kipchimatt always has the freshest greens! Shopping here is a delight.", imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg", imageAlt: "Customer Mercy A." },
-            { name: "John K.", quote: "Great prices and friendly staff. It's truly the heart of shopping in Kericho.", imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg", imageAlt: "Customer John K." },
-            { name: "Sarah W.", quote: "I love the variety of products and the easy layout. Always find what I need!", imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg", imageAlt: "Customer Sarah W." },
-            { name: "David M.", quote: "From grains to personal care, Kipchimatt has everything. Highly recommend!", imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg", imageAlt: "Customer David M." },
-            { name: "Akinyi P.", quote: "Karibu Kipchimatt indeed! It feels like coming home every time I visit.", imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg", imageAlt: "Customer Akinyi P." }
+            { name: "Mercy A.", handle: "@mercy_a", testimonial: "Kipchimatt always has the freshest greens! Shopping here is a delight.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-walking-through-neighborhood_23-2149410309.jpg", imageAlt: "Customer Mercy A." },
+            { name: "John K.", handle: "@john_k", testimonial: "Great prices and friendly staff. It's truly the heart of shopping in Kericho.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-pretty-teenagers-cheerleader-uniforms_23-2149111121.jpg", imageAlt: "Customer John K." },
+            { name: "Sarah W.", handle: "@sarah_w", testimonial: "I love the variety of products and the easy layout. Always find what I need!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-photographing-woman-with-salad-leaf-head_23-2148114096.jpg", imageAlt: "Customer Sarah W." },
+            { name: "David M.", handle: "@david_m", testimonial: "From grains to personal care, Kipchimatt has everything. Highly recommend!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2639.jpg", imageAlt: "Customer David M." },
+            { name: "Akinyi P.", handle: "@akinyi_p", testimonial: "Karibu Kipchimatt indeed! It feels like coming home every time I visit.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/women-having-fun-after-shopping-laughing-looking-camera_23-2148150049.jpg", imageAlt: "Customer Akinyi P." }
           ]}
           testimonialRotationInterval={5000}
           useInvertedBackground={false}
